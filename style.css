@@ -537,7 +537,7 @@ h1,h2,h3{letter-spacing:-.03em}
 @media (min-width:1241px) and (max-width:1440px){.nav ul{gap:14px}.nav a{font-size:15px}}
 
 /* 갤러리 · 교육 소개 영상 (세로 9:16) */
-.vid-grid{display:grid;grid-template-columns:repeat(2,minmax(0,320px));gap:24px}
+.vid-grid{display:grid;grid-template-columns:repeat(3,minmax(0,320px));gap:24px}
 .vid{margin:0}
 .vid video{display:block;width:100%;aspect-ratio:9/16;border-radius:var(--radius);background:#2F145C;object-fit:cover}
 .vid figcaption{margin-top:12px;line-height:1.5}
