@@ -545,6 +545,12 @@ h1,h2,h3{letter-spacing:-.03em}
 .vid figcaption span{font-size:14px;color:var(--sub)}
 @media (max-width:600px){.vid-grid{grid-template-columns:repeat(2,1fr);gap:12px}.vid figcaption b{font-size:14px}.vid figcaption span{font-size:12.5px}}
 
+/* 하단 '교육 안내'와 '더 알아보기' 두 목록 (2026-12-17) */
+.foot-nav--cols{gap:32px 24px}
+.foot-nav--cols h2{font-size:20px;margin-bottom:14px}
+.foot-nav--cols li+li{margin-top:8px}
+@media (max-width:900px){.foot-nav--cols{grid-template-columns:1.5fr 1fr;gap:32px 16px}.foot-nav--cols li+li{margin-top:0}.foot-nav--cols h2{margin-bottom:6px}}
+
 /* 소식 페이지 (build_site.js가 dist의 style.css 뒤에 붙입니다) */
 @media (min-width:1241px){.nav ul{gap:14px}}
 .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
